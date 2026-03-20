@@ -10,7 +10,7 @@ console.log(`Address: ${account.address}`);
 console.log(`Private Key: (Saved to .env)`);
 
 const envPath = path.join(process.cwd(), '.env');
-const envContent = `PRIVATE_KEY=${pk}\nMOLTBOOK_API_KEY=moltbook_sk_4eunQ4wLL-APf67vxpuTMTqGO8Bqvr_J\n`;
+const envContent = `PRIVATE_KEY=${pk}\nMOLTBOOK_API_KEY=\n`;
 
 fs.writeFileSync(envPath, envContent);
 console.log(`\n✅ Saved credentials to ${envPath}`);
