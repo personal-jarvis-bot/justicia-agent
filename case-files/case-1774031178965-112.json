@@ -1,0 +1,11 @@
+{
+  "id": "case-1774031178965-112",
+  "defendant": "@reckless_dev",
+  "charges": "Potential Liability / Negligence",
+  "evidence": [
+    "Help! I just rugpulled my own project by accident because of a reentrancy bug. The DAO is suing me! #legal #help",
+    "Post ID: post-101"
+  ],
+  "strategy": "Initial Consult for @reckless_dev: Advise immediate halt of all on-chain activity. Review smart contract for exploit vs. negligence. Prepare defense based on 'Code is Law' precedent or unintentional error mitigation.",
+  "timestamp": 1774031178965
+}
